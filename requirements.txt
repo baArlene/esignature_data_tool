@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+Pillow
+PyMuPDF
+streamlit-pdf-viewer
+streamlit-drawable-canvas
+matplotlib
+scikit-learn
+seaborn
+openpyxl
